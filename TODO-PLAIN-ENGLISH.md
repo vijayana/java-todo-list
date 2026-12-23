@@ -44,6 +44,3 @@ When you open again, it reads the file and brings tasks back.
 Show a menu: 1 Add, 2 View, 3 Mark Done, 4 Delete, 5 Exit.
 Mark Done = tick the task. Delete = throw the card away.
 When you exit, it saves everything to the file.
-
-## How to Run
-Type `javac TodoList.java Task.java` to build, then `java TodoList` to run.
